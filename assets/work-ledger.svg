@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="570" viewBox="0 0 1120 570" role="img" aria-labelledby="folio-title">
+<title id="folio-title">Selected work index: Insider Lens, Principal Mirage, CyberVault X and GeoTrace Forensics X, plus three project-specific proof labels.</title>
+<rect width="1120" height="570" fill="#F7F3EB"/><rect x="715" width="405" height="570" fill="#151B29"/>
+<text x="46" y="53" fill="#151B29" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.2">B/W  /  WORK INDEX</text>
+<text x="665" y="53" text-anchor="end" fill="#60656A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.5">FOLIO 01—04</text>
+<path d="M45 68H668" stroke="#151B29" stroke-opacity=".4"/>
+<text x="44" y="122" fill="#151B29" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700">Selected investigations<tspan fill="#EF8D72">.</tspan></text>
+<line x1="45" y1="152" x2="668" y2="152" stroke="#151B29" stroke-opacity=".18"/>
+<text x="47" y="194" fill="#151B29" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700">01</text>
+<rect x="103" y="172" width="9" height="27" fill="#F5AA92"/>
+<text x="130" y="188" fill="#151B29" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="740">INSIDER LENS</text>
+<text x="130" y="211" fill="#60656A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing=".6">SATELLITE EVIDENCE  /  NASA SPACE APPS</text>
+<text x="665" y="211" fill="#151B29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8">568 CELL-DAY KEYS</text><line x1="45" y1="239" x2="668" y2="239" stroke="#151B29" stroke-opacity=".18"/>
+<text x="47" y="281" fill="#151B29" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700">02</text>
+<rect x="103" y="259" width="9" height="27" fill="#B9BCF6"/>
+<text x="130" y="275" fill="#151B29" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="740">PRINCIPAL MIRAGE</text>
+<text x="130" y="298" fill="#60656A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing=".6">AUTHORIZATION CONTEXT  /  REPRODUCTION</text>
+<text x="665" y="298" fill="#151B29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8">5 FAILURE MODES</text><line x1="45" y1="326" x2="668" y2="326" stroke="#151B29" stroke-opacity=".18"/>
+<text x="47" y="368" fill="#151B29" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700">03</text>
+<rect x="103" y="346" width="9" height="27" fill="#BBDBC9"/>
+<text x="130" y="362" fill="#151B29" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="740">CYBERVAULT X</text>
+<text x="130" y="385" fill="#60656A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing=".6">LOCAL SECURITY  /  THREAT MODEL</text>
+<text x="665" y="385" fill="#151B29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8">AES-GCM / PROOF</text><line x1="45" y1="413" x2="668" y2="413" stroke="#151B29" stroke-opacity=".18"/>
+<text x="47" y="455" fill="#151B29" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700">04</text>
+<rect x="103" y="433" width="9" height="27" fill="#F5AA92"/>
+<text x="130" y="449" fill="#151B29" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" font-weight="740">GEOTRACE FORENSICS X</text>
+<text x="130" y="472" fill="#60656A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing=".6">EVIDENCE PROVENANCE  /  DESKTOP TOOL</text>
+<text x="665" y="472" fill="#151B29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8">GPS ≠ OCR LEAD</text><path d="M45 506H668" stroke="#151B29" stroke-opacity=".3"/>
+<text x="46" y="537" fill="#62676A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">OPEN SOURCE · TESTABLE WORK · EXPLICIT LIMITS</text>
+<text x="751" y="53" fill="#BBDBC9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2">02 / PROOF DESK</text>
+<path d="M751 68H1080" stroke="#BBDBC9" stroke-opacity=".65"/>
+<text x="750" y="115" fill="#F7F3EB" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-style="italic">Claims with a trail.</text>
+<text x="750" y="183" fill="#F7F3EB" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="68" font-weight="750">568</text>
+<text x="751" y="207" fill="#F7F3EB" fill-opacity=".72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">INSIDER LENS / POSITIVE CELL-DAY KEYS</text>
+<path d="M750 225H1080" stroke="#F7F3EB" stroke-opacity=".2"/>
+<text x="750" y="299" fill="#F7F3EB" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="63" font-weight="750">10,524</text>
+<text x="751" y="323" fill="#F7F3EB" fill-opacity=".72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">INSIDER LENS / RETAINED SOURCE RECORDS</text>
+<path d="M750 341H1080" stroke="#F7F3EB" stroke-opacity=".2"/>
+<text x="750" y="415" fill="#B9BCF6" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="65" font-weight="750">05</text>
+<text x="751" y="439" fill="#F7F3EB" fill-opacity=".72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">PRINCIPAL MIRAGE / REPRODUCED CHAINS</text>
+<rect x="750" y="484" width="330" height="51" fill="#BBDBC9"/>
+<text x="768" y="505" fill="#151B29" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.2">READ THE SOURCE AND THE LIMITS</text>
+<text x="768" y="522" fill="#151B29" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700">The evidence is the story.</text>
+</svg>
