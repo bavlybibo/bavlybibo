@@ -6,7 +6,7 @@
 </picture>
 
 <p align="center">
-  <strong>Security Researcher in Training · Builder of Evidence-Led Security Systems</strong><br />
+  <strong>Security Researcher · Security Engineer · Evidence-Led Product Builder</strong><br />
   Web/API Security &nbsp;·&nbsp; Authorization &nbsp;·&nbsp; Digital Forensics &nbsp;·&nbsp; Security Engineering
   <br /><br />
   <a href="mailto:bavlywagyh@gmail.com">Email</a> &nbsp; / &nbsp;
