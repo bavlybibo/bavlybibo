@@ -13,58 +13,17 @@
   <a href="https://github.com/bavlybibo?tab=repositories">Repositories</a>
 </p>
 
-I'm **Bavly Wagyh**, a Network & Cyber Security Technology undergraduate at **Elsewedy University of Technology (SUT), Egypt** (expected graduation: **2027**).
+I'm **Bavly Wagyh**, a cybersecurity undergraduate at **Elsewedy University of Technology (SUT), Egypt** (class of **2027**). I study what security systems *actually* guarantee, reproduce their behavior, and build tools that make evidence inspectable.
 
-I work at the intersection of **offensive security, practical software engineering, and evidence-driven analysis**. I investigate web and API vulnerabilities within authorized scope, reproduce security behavior, and build tools that make technical claims testable. I'm particularly interested in where a system's *actual guarantees* differ from what its interface or documentation suggests.
-
-| Security research | Engineering | Background |
+| SECURITY RESEARCH | ENGINEERED SYSTEMS | RECOGNITION |
 | :-- | :-- | :-- |
-| Accepted, closed **paid** vulnerability reports involving **Apple, Huawei & Porsche** | Deployed investigation tools, security prototypes, testing and documentation | Cybersecurity undergraduate · hands-on IT, networking and security training |
+| Authorized Web/API testing, reproducible findings and responsible disclosure | **Insider Lens · GeoTrace Forensics X · CyberVault X** | **NASA Space Apps Cairo 2026 — Local Winner** · accepted, closed paid reports involving **Apple, Huawei & Porsche** |
+
+**[Selected work](#01--selected-work)** &nbsp;·&nbsp; **[Methods & stack](#02--methods--technical-stack)** &nbsp;·&nbsp; **[Recognition](#03--security-research--competitive-practice)** &nbsp;·&nbsp; **[Training](#04--education-training--credentials)**
 
 ---
 
-## 01 / What I actually do
-
-<picture>
-  <source media="(max-width: 640px)" srcset="./assets/field-atlas-mobile.svg" />
-  <img src="./assets/field-atlas.svg" width="100%" alt="Field atlas of four practices: Web and API security, systems, digital evidence, and security engineering" />
-</picture>
-
-My work is organized around **testing a claim, examining the system, preserving evidence, and building a verified result.**
-
-<details>
-<summary><b>Explore what each security discipline means in practice</b></summary>
-
-| Focus | Practice |
-| :-- | :-- |
-| **Web & API security** | Authorized penetration testing, request/response analysis, authentication and authorization testing, bug bounty research, reproducible reporting. |
-| **Network & systems security** | Traffic analysis, network segmentation, identity and access controls, Windows/Linux administration, security monitoring workflows. |
-| **Digital forensics** | EXIF/GPS investigation, integrity hashing, evidence provenance, chain of custody, and explicit confidence boundaries. |
-| **Security product engineering** | Python-backed tools, web interfaces, automated checks, threat models, and research prototypes that make limitations visible. |
-
-</details>
-
-### Languages, platforms & tools
-
-**Programming:** Python · JavaScript · PHP · C++ · Java  
-**Web & data:** HTML/CSS · SQL/MySQL · Flask · Laravel · REST APIs
-
-<details>
-<summary><b>Explore the full security and engineering toolkit</b></summary>
-
-| | Working stack |
-| :-- | :-- |
-| **Offensive security** | Burp Suite · Nmap · Nuclei · sqlmap · Metasploit · subfinder · gobuster · wfuzz |
-| **Networks & forensics** | Wireshark · TCP/IP · firewall operations · EXIF/GPS analysis · SHA-256 evidence workflows |
-| **Systems & development** | Linux (Kali/Ubuntu) · Windows/Windows Server · Git · PyQt · MapLibre |
-
-<sub>The stack spans projects, labs, university work and technical training; it isn't a claim of equal mastery or professional certification in every tool.</sub>
-
-</details>
-
----
-
-## 02 / Selected engineering & research work
+## 01 / Selected work
 
 ### <sub>CASE 01 / SATELLITE EVIDENCE</sub> [Insider Lens](https://github.com/bavlybibo/Insider-Lens)
 
@@ -102,6 +61,50 @@ A Windows-first image-investigation workbench with **EXIF/GPS inspection, SHA-25
 <sub>Diagrams are original workflow illustrations, **not product screenshots**.</sub>
 
 **Also:** [WiGuard Nexus / Wireless Policy Manager](https://github.com/moayadayman15/WiGuard-Nexus-Packet-Tracer-Intelligence) — a team project for SSID/VLAN and role-policy validation, audit records and reporting · [Principal Mirage reproduction](https://github.com/bavlybibo/principal-mirage-repro) — a public security-research reproduction/prototype.
+
+---
+
+## 02 / Methods & technical stack
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/research-signal-mobile-static.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/research-signal-static.svg" />
+  <source media="(max-width: 640px)" srcset="./assets/research-signal-mobile.svg" />
+  <img src="./assets/research-signal.svg" width="100%" alt="Conceptual research signal network with paths connecting 10 nodes. The side panel lists Bavly's work across web and API security, forensics, research, systems and validation; it is not live telemetry." />
+</picture>
+<sub>Conceptual motion study, not live security telemetry or an evidence graph. Adapted from the open-source Neural Pulse Lattice; [license and attribution](THIRD_PARTY_NOTICES.md). Static artwork is provided for reduced-motion viewing.</sub>
+
+My process is **scope → reproduce → preserve → validate → communicate uncertainty**. Every strong claim should have a traceable source or an explicit limitation.
+
+<details>
+<summary><b>Explore what each security discipline means in practice</b></summary>
+
+| Focus | Practice |
+| :-- | :-- |
+| **Web & API security** | Authorized penetration testing, request/response analysis, authentication and authorization testing, bug bounty research, reproducible reporting. |
+| **Network & systems security** | Traffic analysis, network segmentation, identity and access controls, Windows/Linux administration, security monitoring workflows. |
+| **Digital forensics** | EXIF/GPS investigation, integrity hashing, evidence provenance, chain of custody, and explicit confidence boundaries. |
+| **Security product engineering** | Python-backed tools, web interfaces, automated checks, threat models, and research prototypes that make limitations visible. |
+
+</details>
+
+### Languages, platforms & tools
+
+**Programming:** Python · JavaScript · PHP · C++ · Java  
+**Web & data:** HTML/CSS · SQL/MySQL · Flask · Laravel · REST APIs
+
+<details>
+<summary><b>Explore the full security and engineering toolkit</b></summary>
+
+| | Working stack |
+| :-- | :-- |
+| **Offensive security** | Burp Suite · Nmap · Nuclei · sqlmap · Metasploit · subfinder · gobuster · wfuzz |
+| **Networks & forensics** | Wireshark · TCP/IP · firewall operations · EXIF/GPS analysis · SHA-256 evidence workflows |
+| **Systems & development** | Linux (Kali/Ubuntu) · Windows/Windows Server · Git · PyQt · MapLibre |
+
+<sub>These tools span real projects, labs and training; listing one does not imply equal mastery, independent assessment or a professional certification.</sub>
+
+</details>
 
 ---
 
