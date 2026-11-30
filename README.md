@@ -72,7 +72,7 @@ A Windows-first image-investigation workbench with **EXIF/GPS inspection, SHA-25
   <source media="(max-width: 640px)" srcset="./assets/research-signal-mobile.svg" />
   <img src="./assets/research-signal.svg" width="100%" alt="Conceptual research signal network with paths connecting 10 nodes. The side panel lists Bavly's work across web and API security, forensics, research, systems and validation; it is not live telemetry." />
 </picture>
-<sub>Conceptual motion study, not live security telemetry or an evidence graph. Adapted from the open-source Neural Pulse Lattice; [license and attribution](THIRD_PARTY_NOTICES.md). Static artwork is provided for reduced-motion viewing.</sub>
+<sub>Conceptual motion study, not live security telemetry or an evidence graph. Adapted from the open-source Neural Pulse Lattice; see <a href="./THIRD_PARTY_NOTICES.md">license and attribution</a>. Static artwork is provided for reduced-motion viewing.</sub>
 
 My process is **scope → reproduce → preserve → validate → communicate uncertainty**. Every strong claim should have a traceable source or an explicit limitation.
 
