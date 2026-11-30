@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="420" viewBox="0 0 1120 420" role="img" aria-labelledby="cover-title">
+<title id="cover-title">Bavly Wagyh — security research, systems engineering and digital forensics. Editorial illustration; no live metrics.</title>
+<style>
+  .rise{animation:rise .85s cubic-bezier(.2,.7,.2,1) both}
+  .r2{animation-delay:.12s}.r3{animation-delay:.24s}.r4{animation-delay:.36s}
+  .orbit{transform-origin:870px 205px;animation:orbit 36s linear infinite}
+  .signal{animation:signal 3.7s ease-in-out infinite}
+  @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes orbit{to{transform:rotate(360deg)}}
+  @keyframes signal{0%,100%{opacity:.32}50%{opacity:1}}
+  @media(prefers-reduced-motion:reduce){.rise,.orbit,.signal{animation:none}}
+</style>
+<rect width="1120" height="420" fill="#151B29"/><path d="M74 0V420" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M148 0V420" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M222 0V420" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M296 0V420" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M370 0V420" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M444 0V420" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M518 0V420" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M592 0V420" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M666 0V420" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M740 0V420" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M814 0V420" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M888 0V420" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M962 0V420" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M1036 0V420" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M1110 0V420" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M0 74H1120" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M0 148H1120" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M0 222H1120" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M0 296H1120" stroke="#FFFFFF" stroke-opacity=".025"/><path d="M0 370H1120" stroke="#FFFFFF" stroke-opacity=".025"/>
+<path d="M46 54H1074M46 389H1074" stroke="#F7F3EB" stroke-opacity=".23"/>
+<rect x="46" y="45" width="35" height="6" fill="#F5AA92"/>
+<text x="95" y="49" fill="#F7F3EB" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.6">B/W   /   RESEARCH ATLAS</text>
+<text x="1074" y="49" fill="#B9BCF6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2" text-anchor="end">CAIRO · 2026</text>
+<g class="rise"><text x="45" y="177" fill="#F7F3EB" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="119" letter-spacing="-7">BAVLY</text></g>
+<g class="rise r2"><text x="45" y="289" fill="#F7F3EB" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="119" letter-spacing="-7">WAGYH<tspan fill="#F5AA92">.</tspan></text></g>
+<g class="rise r3"><text x="49" y="336" fill="#BBDBC9" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-style="italic">Research made inspectable.</text></g>
+<text x="48" y="405" fill="#F7F3EB" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" letter-spacing="1.7">WEB / API    ·    SECURITY ENGINEERING    ·    DIGITAL FORENSICS</text>
+<text x="1072" y="405" text-anchor="end" fill="#F7F3EB" fill-opacity=".65" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2">EVIDENCE BEFORE ASSERTION  /  001</text>
+<g transform="translate(0,0)">
+  <circle cx="870" cy="205" r="138" fill="none" stroke="#F7F3EB" stroke-opacity=".1"/>
+  <circle cx="870" cy="205" r="106" fill="none" stroke="#B9BCF6" stroke-opacity=".27" stroke-dasharray="3 9"/>
+  <circle cx="870" cy="205" r="73" fill="none" stroke="#F7F3EB" stroke-opacity=".22"/>
+  <circle cx="870" cy="205" r="35" fill="none" stroke="#BBDBC9" stroke-opacity=".55"/>
+  <path d="M727 205H1013M870 62V348" stroke="#F7F3EB" stroke-opacity=".12"/>
+  <g class="orbit"><path d="M870 99A106 106 0 0 1 976 205" fill="none" stroke="#F5AA92" stroke-width="2.5" stroke-linecap="round"/><circle cx="870" cy="99" r="6" fill="#F5AA92"/></g>
+  <circle cx="870" cy="205" r="9" fill="#B9BCF6" class="signal"/>
+  <circle cx="940" cy="275" r="4" fill="#BBDBC9"/>
+  <circle cx="789" cy="153" r="4" fill="#F5AA92"/>
+  <path d="M789 153L870 205L940 275" fill="none" stroke="#B9BCF6" stroke-opacity=".55"/>
+  <text x="870" y="218" text-anchor="middle" fill="#F7F3EB" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.9">TRACE</text>
+</g>
+<text x="870" y="76" fill="#F7F3EB" fill-opacity=".7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.3">INVESTIGATE</text>
+<text x="870" y="345" fill="#F7F3EB" fill-opacity=".7" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.3">REPRODUCE  /  VERIFY</text>
+</svg>
