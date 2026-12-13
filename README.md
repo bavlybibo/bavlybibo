@@ -125,6 +125,29 @@ The design principle is simple: **a plausible location is not a proven location*
 
 A collaborative academic wireless-policy project connecting **SSID/VLAN segmentation, role policy, Packet Tracer analysis, event ingestion, audits and reporting**. Its emphasis is making network configuration and access policy **checkable**, not merely diagrammed.
 
+### <sub>06 / AI SECURITY & VULNERABILITY RESEARCH</sub> [Reference-Anchored Explainable Vulnerability Prioritization](https://github.com/bavlybibo/reference-anchored-vulnerability-prioritization)
+
+**Research software preview · Temporal ML evaluation · Explainable ranking · Evidence-aware remediation**
+
+This project investigates a practical question: how can vulnerability prioritization remain **stable, explainable and auditable** when the candidate list, available evidence and remediation capacity change?
+
+The framework integrates CVE records, CISA KEV and historical FIRST EPSS evidence with four candidate ML pipelines, a frozen reference distribution, grouped Shapley attribution and an advisory patch-capacity policy. The engineering work was AI-assisted; the project is an academic research prototype, not a production scanner or a peer-reviewed publication.
+
+| Verified engineering evidence | Observed result |
+| :-- | --: |
+| Automated local regression tests | **93 passed** |
+| Bounded real-record diagnostic | **516 records examined** |
+| Peer-composition stress trials | **30** |
+| Maximum score shift, cohort-relative → anchored | **29.28 → 0 percentage points** |
+| Historical EPSS queries / commit-pinned CVE versions | **20 / 10** |
+| Hosted GitHub Actions validation | **Passed** |
+
+The stability result concerns **fixed-reference scores**, not improved exploitation prediction, top-k invariance or superiority over EPSS. Full historical retraining and independent predictive validation remain open.
+
+**[Project repository](https://github.com/bavlybibo/reference-anchored-vulnerability-prioritization)** · **[Validation run](https://github.com/bavlybibo/reference-anchored-vulnerability-prioritization/actions/runs/49169420825)**
+
+<sub>Repository access is subject to its current GitHub visibility.</sub>
+
 ---
 
 ## 02 / Research & disclosure
@@ -184,6 +207,7 @@ I work across both **offensive-security reasoning** and **defensive/security-pro
 | **Discovery & validation** | Nmap, Nuclei, sqlmap, subfinder, gobuster, wfuzz, Metasploit and reproducible reporting within authorized scope. |
 | **Networks & detection** | TCP/IP, network segmentation, VLANs, Wireshark, firewall administration, access control, SOC workflows and network evidence. |
 | **Forensic workflows** | EXIF/GPS, OCR/OSINT leads, hashing, provenance, evidence confidence, case/report workflows and privacy boundaries. |
+| **AI security & research software** | Python, scikit-learn, Random Forest, XGBoost, LightGBM, temporal validation, CVE/KEV/EPSS, grouped Shapley attribution, reproducible experiments. |
 | **Engineering & systems** | Python, JavaScript, PHP, C++, Java; Flask, Laravel, SQL/MySQL, REST APIs, Git, Linux, Windows/Windows Server, desktop UI development. |
 
 **Practical distinction:** some tools come from projects, others from internships, coursework, labs and competition practice. A tool's appearance here does not imply an independent professional certification.
