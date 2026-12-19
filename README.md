@@ -6,6 +6,8 @@ Network & Cyber Security Technology undergraduate at Elsewedy University of Tech
 
 I investigate application security and trust boundaries, build security and forensic tools, and develop research software with reproducible tests and traceable evidence.
 
+**NASA Space Apps Cairo 2026 Local Winner** · Responsible vulnerability disclosure · GenHacks 2026
+
 [LinkedIn](https://www.linkedin.com/in/bavly-wagyh-9a4645208/) · [Email](mailto:bavlywagyh@gmail.com) · [All repositories](https://github.com/bavlybibo?tab=repositories)
 
 ---
@@ -23,9 +25,11 @@ Six public projects spanning application security, secure software, digital fore
 | **[GeoTrace Forensics X](https://github.com/bavlybibo/geotrace-forensics)**<br>Digital Forensics · Python | Desktop forensic image-analysis workbench for EXIF/GPS, hashes, case management, OCR/map leads and privacy-gated enrichment. Distinguishes native evidence from unverified location leads.<br>[Analyst guide](https://github.com/bavlybibo/geotrace-forensics/blob/main/ANALYST_GUIDE.md) · [Privacy model](https://github.com/bavlybibo/geotrace-forensics/blob/main/PRIVACY.md) |
 | **[Reference-Anchored Vulnerability Prioritization](https://github.com/bavlybibo/reference-anchored-vulnerability-prioritization)**<br>AI Security · Python, ML | Academic research prototype for stable, explainable vulnerability ranking and capacity-aware patch planning. Records 93 passing tests and a bounded reference-score stability diagnostic; full historical training and independent predictive validation remain open.<br>[Research evidence](https://github.com/bavlybibo/reference-anchored-vulnerability-prioritization#what-the-experiments-show) · [CI validation](https://github.com/bavlybibo/reference-anchored-vulnerability-prioritization/actions/runs/49169420825) |
 
+**Additional team project:** [WiGuard Nexus](https://github.com/moayadayman15/WiGuard-Nexus-Packet-Tracer-Intelligence) — wireless policy validation, Packet Tracer analysis, audit trails and network-security reporting.
+
 ## Recognition & security research
 
-- **NASA Space Apps Challenge 2026 (Cairo):** Local Winner with Insider Lens; not a global nominee.
+- **NASA Space Apps Challenge 2026 (Cairo):** Local Winner with Insider Lens.
 - **Responsible disclosure:** Accepted, closed and paid vulnerability reports involving Apple, Huawei and Porsche. Report details remain private where required by disclosure rules.
 - **ICMTC Cybersecurity 2026:** University team placed in the Top 5 in qualifiers and Top 10 in the final.
 - **GenHacks 2026:** Developed and presented RIVRAQ as an independent research and engineering project.
